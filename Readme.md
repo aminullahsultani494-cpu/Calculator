@@ -1,5 +1,7 @@
             Calculator Project!
 
+            Live demo link: https://aminullahsultani494-cpu.github.io/Calculator/
+
      A modern, functional calculator built with HTML, CSS, and vanilla JavaScript. This project contains clean code and great UI with easy & smooth buttons to use and do you math.
 
         Core Features:
